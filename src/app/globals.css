@@ -1,26 +1,100 @@
 @import "tailwindcss";
+@theme inline {
+  --font-script: var(--font-dancing-script);
+  --font-sans: var(--font-plus-jakarta);
+
+  --color-luxe-pink: #8e2a4a;
+  --color-luxe-pink-dark: #6f1f39;
+  --color-luxe-pink-soft: #f9e6ec;
+  --color-luxe-beige: #f5ede6;
+  --color-luxe-cream: #fff9f6;
+  --color-luxe-gold: #c9a24b;
+  --color-luxe-gold-soft: #f3e3bd;
+  --color-luxe-ink: #2a1c22;
+  --color-luxe-muted: #7a6a70;
+  --color-luxe-border: #efe2e6;
+  --color-luxe-green: #1f8a5b;
+  --color-luxe-red: #c62828;
+}
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fff9f5;
+  --foreground: #3b2314;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
+  user-select: none;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-ubuntu), "Ubuntu", sans-serif;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+.font-script {
+  font-family: var(--font-ubuntu), "Ubuntu", sans-serif;
+}
+
+/* Hide scrollbars on horizontal rails (categories, related products) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Slashed old price must always be clearly visible */
+del {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+}
+
+/* Safe area support for mobile bottom navigation (PWA) */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Soft shimmer for slow-internet image loading (LuxeImage) */
+@keyframes luxeShimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+.luxe-shimmer {
+  background: linear-gradient(
+    90deg,
+    #fdf2f2 0%,
+    #f9e8e8 40%,
+    #fdf2f2 80%
+  );
+  background-size: 800px 100%;
+  animation: luxeShimmer 1.4s ease-in-out infinite;
+}
+
+/* Fade-in for images after download */
+@keyframes luxeFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.luxe-fade-in {
+  animation: luxeFadeIn 0.35s ease-out forwards;
 }

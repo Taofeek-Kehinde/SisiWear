@@ -1,0 +1,9 @@
+{
+  "name": "LUXE HER",
+  "short_name": "LUXE HER",
+  "description": "Shop hair, wigs, shoes, bags, makeup and beauty products at LUXE HER.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9F5",
+  "theme_color": "#D96C7B"
+}
