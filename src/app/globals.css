@@ -56,7 +56,7 @@ body {
 /* Slashed old price must always be clearly visible */
 del {
   text-decoration: line-through;
-  text-decoration-thickness: 1.5px;
+  text-decoration-thickness: 1px;
 }
 
 /* Safe area support for mobile bottom navigation (PWA) */

@@ -37,9 +37,10 @@ export function LuxeImage({
     if (!src || !isLoading) return;
     const timer = setTimeout(() => {
       setImageStatus({ src, status: "error" });
+      onError?.();
     }, 8000);
     return () => clearTimeout(timer);
-  }, [src, isLoading]);
+  }, [src, isLoading, onError]);
 
   if (!src || hasError) {
     return (

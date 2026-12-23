@@ -78,7 +78,7 @@ export function HeroBanner() {
   const bannerImage =
     banner.image_url && banner.image_url !== failedImageUrl
       ? banner.image_url
-      : "/banner.png";
+      : "/banner.webp";
 
   return (
     <section className="w-full">
@@ -90,7 +90,7 @@ export function HeroBanner() {
             fill
             priority
             sizes="100vw"
-            className="object-cover scale-105"
+            className="object-cover scale-110 sm:scale-105"
             fallbackLabel={banner.title}
             onError={() => {
               if (banner.image_url) setFailedImageUrl(banner.image_url);

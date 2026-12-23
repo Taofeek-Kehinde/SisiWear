@@ -26,6 +26,7 @@ const KNOWN_TOP_SEGMENTS = new Set([
   "flash-sales",
   "manifest.json",
   "banner.png",
+  "banner.webp",
   "favicon.ico",
   "robots.txt",
   "sitemap.xml",
@@ -96,6 +97,6 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!_next/static|_next/image|favicon.ico|manifest.json|banner.png|icons).*)",
+    "/((?!_next/static|_next/image|favicon.ico|manifest.json|banner.png|banner.webp|icons).*)",
   ],
 };
