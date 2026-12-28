@@ -15,9 +15,9 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Report a Product | LUXE HER",
+  title: "Report a Product | Bliss Wear",
   description:
-    "How to report a faulty product, wrong item, expired item, prohibited listing or seller issue on LUXE HER.",
+    "How to report a faulty product, wrong item, expired item, prohibited listing or seller issue on Bliss Wear.",
 };
 
 const reportReasons = [
@@ -39,7 +39,7 @@ const reportReasons = [
   {
     icon: Store,
     title: "Store or Seller Issue",
-    body: "Report a store that misrepresented a product, refused support, or violated LUXE HER rules.",
+    body: "Report a store that misrepresented a product, refused support, or violated Bliss Wear rules.",
   },
 ];
 
@@ -54,7 +54,7 @@ const whatToInclude = [
 export default function ReportProductPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I want to report a product issue."
+    "Hello Bliss Wear, I want to report a product issue."
   );
 
   return (
@@ -72,7 +72,7 @@ export default function ReportProductPage() {
           Report a Product
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          Help us keep LUXE HER safe and reliable. Report any product or store
+          Help us keep Bliss Wear safe and reliable. Report any product or store
           issue directly to customer care.
         </p>
       </div>
@@ -128,7 +128,7 @@ export default function ReportProductPage() {
             Never Share Sensitive Card Details
           </h2>
           <p className="text-xs text-luxe-muted mt-1 leading-relaxed">
-            LUXE HER customer care will never ask for your full card number,
+            Bliss Wear customer care will never ask for your full card number,
             CVV or bank password on WhatsApp. Payments are processed securely
             through Paystack before delivery.
           </p>

@@ -12,11 +12,11 @@ export function WhatsAppButton() {
 
   const primaryUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I need help with a product."
+    "Hello Bliss Wear, I need help with a product."
   );
   const secondaryUrl = buildWhatsAppUrl(
     WHATSAPP_SECONDARY,
-    "Hello LUXE HER, I need help with a product."
+    "Hello Bliss Wear, I need help with a product."
   );
 
   return (

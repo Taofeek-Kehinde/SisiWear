@@ -16,15 +16,15 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Cookie Notice | LUXE HER",
+  title: "Cookie Notice | Bliss Wear",
   description:
-    "Cookie Notice explaining how LUXE HER uses cookies and browser storage for guest carts, login sessions and security.",
+    "Cookie Notice explaining how Bliss Wear uses cookies and browser storage for guest carts, login sessions and security.",
 };
 
 export default function CookiesPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I have a question about cookies."
+    "Hello Bliss Wear, I have a question about cookies."
   );
 
   return (
@@ -42,7 +42,7 @@ export default function CookiesPage() {
           Cookie Notice
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          How LUXE HER uses cookies and browser storage to keep your cart,
+          How Bliss Wear uses cookies and browser storage to keep your cart,
           account and shopping experience working properly.
         </p>
       </div>
@@ -55,7 +55,7 @@ export default function CookiesPage() {
             Essential Cookies &amp; Storage Only
           </h2>
           <p className="text-xs text-luxe-muted mt-1 leading-relaxed">
-            LUXE HER uses cookies and local browser storage that are necessary
+            Bliss Wear uses cookies and local browser storage that are necessary
             for guest cart persistence, login sessions and security. We do not
             use third-party advertising trackers.
           </p>
@@ -145,7 +145,7 @@ export default function CookiesPage() {
           Questions About Cookies?
         </h2>
         <p className="text-xs text-luxe-muted mt-1">
-          Chat with LUXE HER customer care on WhatsApp for clarification.
+          Chat with Bliss Wear customer care on WhatsApp for clarification.
         </p>
         <a
           href={whatsappUrl}

@@ -16,9 +16,9 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "About LUXE HER | Hair, Wigs, Shoes, Bags, Makeup & Beauty Store in Lagos",
+  title: "About Bliss Wear | Hair, Wigs, Shoes, Bags, Makeup & Beauty Store in Lagos",
   description:
-    "Learn about LUXE HER, Nigeria's luxury beauty and fashion store for women: hair, wigs, underwear, shoes, bags, makeup, skincare and more.",
+    "Learn about Bliss Wear, Nigeria's luxury beauty and fashion store for women: hair, wigs, underwear, shoes, bags, makeup, skincare and more.",
 };
 
 const values = [
@@ -47,7 +47,7 @@ const values = [
 export default function AboutPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I would like to know more about LUXE HER."
+    "Hello Bliss Wear, I would like to know more about Bliss Wear."
   );
 
   return (
@@ -58,10 +58,10 @@ export default function AboutPage() {
           <Crown className="h-7 w-7 text-luxe-pink" aria-hidden="true" />
         </div>
         <h1 className="font-script text-3xl sm:text-4xl text-luxe-pink">
-          About LUXE HER
+          About Bliss Wear
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2 max-w-xl mx-auto">
-          LUXE HER is a beauty and fashion store built for women in Nigeria.
+          Bliss Wear is a beauty and fashion store built for women in Nigeria.
           Shop hair, wigs, underwear, shoes, bags, lashes, makeup, skincare,
           perfume, hair care tools and accessories in one place.
         </p>
@@ -75,7 +75,7 @@ export default function AboutPage() {
         <p className="text-xs text-luxe-muted leading-relaxed">
           Whether you are looking for a new wig, bundles, frontals, bras,
           panties, heels, sneakers, handbags, eyelashes, lipstick, press-on
-          nails, face serum, body mist or a hair straightener, LUXE HER brings
+          nails, face serum, body mist or a hair straightener, Bliss Wear brings
           it together in a clean, fast shopping experience.
         </p>
       </section>
@@ -107,10 +107,10 @@ export default function AboutPage() {
           </h2>
         </div>
         <p className="text-xs text-luxe-muted leading-relaxed">
-          LUXE HER delivers nationwide across Nigeria with Lagos same-day
+          Bliss Wear delivers nationwide across Nigeria with Lagos same-day
           options where available. All orders must be paid for before delivery.
           Payments are processed securely through Paystack, and card details
-          are never stored on LUXE HER.
+          are never stored on Bliss Wear.
         </p>
       </section>
 

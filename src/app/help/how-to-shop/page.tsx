@@ -18,16 +18,16 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "How to Shop on LUXE HER | LUXE HER",
+  title: "How to Shop on Bliss Wear | Bliss Wear",
   description:
-    "Step-by-step guide on how to browse, add to cart as a guest, log in at checkout, pay before delivery with Paystack or Flutterwave, and track your order on LUXE HER.",
+    "Step-by-step guide on how to browse, add to cart as a guest, log in at checkout, pay before delivery with Paystack or Flutterwave, and track your order on Bliss Wear.",
 };
 
 const steps = [
   {
     icon: Search,
     title: "1. Browse as a Guest",
-    body: "You do not need an account to explore LUXE HER. Browse categories such as Hair, Underwear, Shoes, Bags, Eyelashes, Makeup, Nails, Skincare, Perfume, Hair Care & Tools and Accessories. Use the search bar for wigs, hair, shoes, bags and more.",
+    body: "You do not need an account to explore Bliss Wear. Browse categories such as Hair, Underwear, Shoes, Bags, Eyelashes, Makeup, Nails, Skincare, Perfume, Hair Care & Tools and Accessories. Use the search bar for wigs, hair, shoes, bags and more.",
   },
   {
     icon: ShoppingCart,
@@ -42,7 +42,7 @@ const steps = [
   {
     icon: CreditCard,
     title: "4. Choose Payment Method",
-    body: "Pay before delivery with Paystack (Card, Bank Transfer, USSD) or Flutterwave. Card details are processed securely by the payment provider and are never stored on LUXE HER.",
+    body: "Pay before delivery with Paystack (Card, Bank Transfer, USSD) or Flutterwave. Card details are processed securely by the payment provider and are never stored on Bliss Wear.",
   },
   {
     icon: Truck,
@@ -64,7 +64,7 @@ const steps = [
 export default function HowToShopPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I need help learning how to shop."
+    "Hello Bliss Wear, I need help learning how to shop."
   );
 
   return (
@@ -80,7 +80,7 @@ export default function HowToShopPage() {
 
       <div className="mb-6">
         <h1 className="font-script text-3xl sm:text-4xl text-luxe-pink">
-          How to Shop on LUXE HER
+          How to Shop on Bliss Wear
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
           Everything you need to know about browsing, cart, checkout, payment
@@ -129,7 +129,7 @@ export default function HowToShopPage() {
           Still need help?
         </h2>
         <p className="text-xs text-luxe-muted mt-1">
-          Chat with LUXE HER customer care on WhatsApp for order support,
+          Chat with Bliss Wear customer care on WhatsApp for order support,
           product questions or payment confirmation.
         </p>
         <a

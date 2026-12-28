@@ -2,16 +2,16 @@
 
 "use client";
 
-import React, { useEffect, useState, useCallback } from "react";
-import { PackageOpen, Loader2 } from "lucide-react";
+import React, { useEffect, useState } from "react";
+import Link from "next/link";
+import { PackageOpen } from "lucide-react";
 import { getMixedProducts } from "@/lib/api";
 import type { Product } from "@/types";
 import { ProductCard } from "@/components/product/ProductCard";
 import { ProductCardSkeleton } from "@/components/ui/Skeleton";
 import { EmptyState } from "@/components/ui/EmptyState";
-import { Button } from "@/components/ui/Button";
 
-const FEED_PAGE_SIZE = 50;
+const FEED_PAGE_SIZE = 20;
 
 interface ProductFeedProps {
   title?: string;
@@ -19,46 +19,34 @@ interface ProductFeedProps {
 
 export function ProductFeed({ title = "For You" }: ProductFeedProps) {
   const [products, setProducts] = useState<Product[]>([]);
-  const [page, setPage] = useState(0);
   const [loading, setLoading] = useState(true);
-  const [loadingMore, setLoadingMore] = useState(false);
-  const [hasMore, setHasMore] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const loadPage = useCallback(async (pageIndex: number, replace: boolean) => {
-    if (replace) setLoading(true);
-    else setLoadingMore(true);
+  useEffect(() => {
+    let mounted = true;
 
-    const res = await getMixedProducts({
-      page: pageIndex,
-      pageSize: FEED_PAGE_SIZE,
-    });
+    async function loadProducts() {
+      const res = await getMixedProducts({
+        page: 0,
+        pageSize: FEED_PAGE_SIZE,
+      });
+      if (!mounted) return;
 
-    if (res.error) {
-      setError(res.error);
-      if (replace) setProducts([]);
-      setHasMore(false);
-    } else {
-      const rows = res.data ?? [];
-      setError(null);
-      setProducts((prev) => (replace ? rows : [...prev, ...rows]));
-      setHasMore(rows.length === FEED_PAGE_SIZE);
+      if (res.error) {
+        setError(res.error);
+        setProducts([]);
+      } else {
+        setError(null);
+        setProducts(res.data ?? []);
+      }
+      setLoading(false);
     }
 
-    if (replace) setLoading(false);
-    else setLoadingMore(false);
+    loadProducts();
+    return () => {
+      mounted = false;
+    };
   }, []);
-
-  useEffect(() => {
-    setPage(0);
-    loadPage(0, true);
-  }, [loadPage]);
-
-  const handleLoadMore = () => {
-    const nextPage = page + 1;
-    setPage(nextPage);
-    loadPage(nextPage, false);
-  };
 
   return (
     <section className="w-full">
@@ -66,6 +54,12 @@ export function ProductFeed({ title = "For You" }: ProductFeedProps) {
         <h2 className="font-script text-2xl sm:text-3xl text-luxe-pink">
           {title}
         </h2>
+        <Link
+          href="/category/all"
+          className="text-xs font-semibold text-luxe-pink hover:underline"
+        >
+          See all products
+        </Link>
       </div>
 
       {loading ? (
@@ -91,23 +85,6 @@ export function ProductFeed({ title = "For You" }: ProductFeedProps) {
               <ProductCard key={product.id} product={product} />
             ))}
           </div>
-
-          {hasMore && (
-            <div className="mt-6 flex justify-center">
-              <Button
-                variant="outline"
-                onClick={handleLoadMore}
-                loading={loadingMore}
-                leftIcon={
-                  loadingMore ? undefined : (
-                    <Loader2 className="h-4 w-4" aria-hidden="true" />
-                  )
-                }
-              >
-                Load More
-              </Button>
-            </div>
-          )}
         </>
       )}
     </section>

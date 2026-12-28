@@ -16,15 +16,15 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Payment Information | LUXE HER",
+  title: "Payment Information | Bliss Wear",
   description:
-    "Payment methods and security information for LUXE HER orders. Pay securely before delivery via Paystack or bank transfer.",
+    "Payment methods and security information for Bliss Wear orders. Pay securely before delivery via Paystack or bank transfer.",
 };
 
 export default function PaymentInfoPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I need help with payment for my order."
+    "Hello Bliss Wear, I need help with payment for my order."
   );
 
   return (
@@ -42,7 +42,7 @@ export default function PaymentInfoPage() {
           Payment Information
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          How payments work on LUXE HER and how we keep your payment details
+          How payments work on Bliss Wear and how we keep your payment details
           safe.
         </p>
       </div>
@@ -55,7 +55,7 @@ export default function PaymentInfoPage() {
             Pay Before Delivery
           </h2>
           <p className="text-xs text-luxe-muted mt-1 leading-relaxed">
-            All orders on LUXE HER must be paid for before delivery. Orders are
+            All orders on Bliss Wear must be paid for before delivery. Orders are
             confirmed and dispatched only after payment is verified. Delivery
             fees apply to all orders and are calculated at checkout.
           </p>
@@ -89,7 +89,7 @@ export default function PaymentInfoPage() {
             </h2>
           </div>
           <p className="text-xs text-luxe-muted leading-relaxed">
-            Direct bank transfer to the LUXE HER account provided at checkout.
+            Direct bank transfer to the Bliss Wear account provided at checkout.
             Your order is confirmed after customer care verifies the transfer
             and sends your order reference.
           </p>
@@ -110,7 +110,7 @@ export default function PaymentInfoPage() {
         <ul className="space-y-2 text-xs text-luxe-muted list-disc pl-4">
           <li>
             Card details are entered only on the payment provider&apos;s secure
-            page and are never stored on LUXE HER.
+            page and are never stored on Bliss Wear.
           </li>
           <li>
             We never ask for your full card number, CVV, PIN or bank password
@@ -153,7 +153,7 @@ export default function PaymentInfoPage() {
             Beware of Fraudsters
           </h2>
           <p className="text-xs text-luxe-muted mt-1 leading-relaxed">
-            Always confirm payment details through official LUXE HER customer
+            Always confirm payment details through official Bliss Wear customer
             care numbers before sending money. If anyone contacts you asking for
             card details, OTP or bank password, do not share it.
           </p>

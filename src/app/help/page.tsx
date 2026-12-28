@@ -17,9 +17,9 @@ import {
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Help & Customer Care | LUXE HER",
+  title: "Help & Customer Care | Bliss Wear",
   description:
-    "Contact LUXE HER customer care on WhatsApp or phone for orders, delivery, returns and product questions.",
+    "Contact Bliss Wear customer care on WhatsApp or phone for orders, delivery, returns and product questions.",
 };
 
 const helpTopics = [
@@ -52,11 +52,11 @@ const helpTopics = [
 export default function HelpPage() {
   const primaryWhatsAppUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I need help with an order or product."
+    "Hello Bliss Wear, I need help with an order or product."
   );
   const secondaryWhatsAppUrl = buildWhatsAppUrl(
     WHATSAPP_SECONDARY,
-    "Hello LUXE HER, I need help with an order or product."
+    "Hello Bliss Wear, I need help with an order or product."
   );
 
   return (
@@ -67,7 +67,7 @@ export default function HelpPage() {
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2 max-w-lg mx-auto">
           Chat with us on WhatsApp, call to order, or read answers to common
-          questions about shopping on LUXE HER.
+          questions about shopping on Bliss Wear.
         </p>
       </div>
 

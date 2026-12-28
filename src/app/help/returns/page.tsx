@@ -16,9 +16,9 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "How to Return a Product | LUXE HER",
+  title: "How to Return a Product | Bliss Wear",
   description:
-    "Step-by-step guide on how to request a return or exchange for eligible items on LUXE HER.",
+    "Step-by-step guide on how to request a return or exchange for eligible items on Bliss Wear.",
 };
 
 const steps = [
@@ -56,7 +56,7 @@ const notAccepted = [
 export default function ReturnsHelpPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I want to request a return for my order."
+    "Hello Bliss Wear, I want to request a return for my order."
   );
 
   return (

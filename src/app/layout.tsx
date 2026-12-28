@@ -3,9 +3,9 @@ import { Ubuntu } from "next/font/google";
 import "./globals.css";
 import { TopBar } from "@/components/layout/TopBar";
 import { Header } from "@/components/layout/Header";
-import { FeaturesBar } from "@/components/layout/FeaturesBar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import favicon from "../../public/logo/favicon.png";
 
 const ubuntu = Ubuntu({
   subsets: ["latin"],
@@ -16,17 +16,21 @@ const ubuntu = Ubuntu({
 
 export const metadata: Metadata = {
   title: {
-    default: "LUXE HER | Hair, Wigs, Shoes, Bags, Makeup & Beauty Store in Lagos",
-    template: "%s | LUXE HER",
+    default: "Bliss Wear | Hair, Wigs, Shoes, Bags, Makeup & Beauty Store in Lagos",
+    template: "%s | Bliss Wear",
   },
   description:
     "Shop hair, wigs, shoes, bags, makeup, skincare, underwear and female fashion in Nigeria. Pay Before Delivery. Fast delivery nationwide.",
+  icons: {
+    icon: favicon.src,
+    apple: favicon.src,
+  },
   manifest: "/manifest.json",
-  applicationName: "LUXE HER",
+  applicationName: "Bliss Wear",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "LUXE HER",
+    title: "Bliss Wear",
   },
   robots: {
     index: true,
@@ -55,7 +59,6 @@ export default function RootLayout({
         <TopBar />
         <Header />
         <main className="flex-1">{children}</main>
-        <FeaturesBar />
         <Footer />
         <WhatsAppButton />
       </body>

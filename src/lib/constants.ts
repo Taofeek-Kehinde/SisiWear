@@ -1,6 +1,6 @@
 // src/lib/constants.ts
 
-export const APP_NAME = "LUXE HER";
+export const APP_NAME = "Bliss Wear";
 
 export const APP_TAGLINE =
   "Hair, Wigs, Shoes, Bags, Makeup & Beauty Store in Lagos | Pay Before Delivery";

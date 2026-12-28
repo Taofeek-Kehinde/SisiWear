@@ -15,9 +15,9 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Returns & Refund Timeline | LUXE HER",
+  title: "Returns & Refund Timeline | Bliss Wear",
   description:
-    "Understand the refund timeline and review process after a return is approved on LUXE HER.",
+    "Understand the refund timeline and review process after a return is approved on Bliss Wear.",
 };
 
 const timelineSteps = [
@@ -50,7 +50,7 @@ const timelineSteps = [
 export default function RefundTimelinePage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello LUXE HER, I want to check my refund status."
+    "Hello Bliss Wear, I want to check my refund status."
   );
 
   return (
@@ -68,7 +68,7 @@ export default function RefundTimelinePage() {
           Returns &amp; Refund Timeline
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          How long each step takes after you request a return on LUXE HER.
+          How long each step takes after you request a return on Bliss Wear.
         </p>
       </div>
 

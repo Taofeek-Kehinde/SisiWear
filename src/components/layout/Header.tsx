@@ -67,7 +67,7 @@ export function Header() {
         {/* Logo */}
         <Link href="/" className="flex flex-col leading-none shrink-0">
           <span className="font-script text-2xl sm:text-3xl font-bold text-luxe-pink">
-            LUXE HER
+            Bliss Wear
           </span>
           <span className="text-[9px] tracking-widest uppercase text-luxe-gold hidden sm:block">
             Hair · Beauty · Fashion
@@ -109,7 +109,7 @@ export function Header() {
         {/* Cart */}
         <Link
           href="/cart"
-          className="relative flex items-center gap-1.5 px-2 py-1.5 rounded-lg hover:bg-luxe-pink-soft text-luxe-ink"
+          className="relative ml-auto flex items-center gap-1.5 px-2 py-1.5 rounded-lg hover:bg-luxe-pink-soft text-luxe-ink md:ml-0"
           aria-label={`Cart with ${totalItems} items`}
         >
           <ShoppingCart className="h-5 w-5" aria-hidden="true" />
