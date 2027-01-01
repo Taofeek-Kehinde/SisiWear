@@ -74,7 +74,7 @@ export default function CookiePreferencesPage() {
           Cookie Preferences
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          Choose which optional browser storage Bliss Wear may use on this device.
+          Choose which optional browser storage Sisi Wear may use on this device.
           Essential cookies are always active so your cart and login work.
         </p>
       </div>
@@ -112,7 +112,7 @@ export default function CookiePreferencesPage() {
                 Recently Viewed &amp; Preferences
               </h2>
               <p className="text-xs text-luxe-muted mt-1 leading-relaxed">
-                Allows Bliss Wear to remember products you recently clicked so
+                Allows Sisi Wear to remember products you recently clicked so
                 they appear in the Recently Viewed section on this device.
               </p>
             </div>
@@ -148,7 +148,7 @@ export default function CookiePreferencesPage() {
             aria-hidden="true"
           />
           <p className="text-xs text-luxe-muted leading-relaxed">
-            Bliss Wear does not use third-party advertising trackers. Turning off
+            Sisi Wear does not use third-party advertising trackers. Turning off
             Recently Viewed does not affect completed orders or account access.
           </p>
         </section>

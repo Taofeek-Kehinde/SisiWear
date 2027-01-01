@@ -67,7 +67,7 @@ export function Header() {
         {/* Logo */}
         <Link href="/" className="flex flex-col leading-none shrink-0">
           <span className="font-script text-2xl sm:text-3xl font-bold text-luxe-pink">
-            Bliss Wear
+            Sisi Wear
           </span>
           <span className="text-[9px] tracking-widest uppercase text-luxe-gold hidden sm:block">
             Hair · Beauty · Fashion

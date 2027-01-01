@@ -11,7 +11,7 @@ import { CurrentYear } from "@/components/ui/CurrentYear";
 
 const usefulLinks = [
   { label: "Service Center", href: "/help" },
-  { label: "How to shop on Bliss Wear", href: "/help/how-to-shop" },
+  { label: "How to shop on Sisi Wear", href: "/help/how-to-shop" },
   { label: "Delivery options and timelines", href: "/help/delivery" },
   { label: "How to return a product", href: "/help/returns" },
   { label: "Report a Product", href: "/help/report" },
@@ -26,7 +26,7 @@ const privacyLinks = [
 ];
 
 const aboutLinks = [
-  { label: "About Bliss Wear", href: "/about" },
+  { label: "About Sisi Wear", href: "/about" },
   { label: "Terms and Conditions", href: "/terms" },
   { label: "Payment Information", href: "/payment-info" },
   { label: "Official Stores", href: "/stores" },
@@ -67,7 +67,7 @@ export function Footer() {
           {/* Column 2: About & Privacy */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-3">
-              About Bliss Wear
+              About Sisi Wear
             </h4>
             <ul className="space-y-2 text-xs text-gray-300">
               {aboutLinks.map((link) => (
@@ -122,7 +122,7 @@ export function Footer() {
         {/* Bottom strip */}
         <div className="border-t border-gray-600 mt-8 pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-gray-400">
           <p>
-            &copy; <CurrentYear /> Bliss Wear. All rights reserved.
+            &copy; <CurrentYear /> Sisi Wear. All rights reserved.
           </p>
           <p className="text-gray-500">
             Hair, Wigs, Shoes, Bags, Makeup &amp; Beauty Store in Lagos

@@ -259,7 +259,7 @@ export default function CheckoutPage() {
   if (orderRef) {
     const waUrl = buildWhatsAppUrl(
       WHATSAPP_PRIMARY,
-      `Hello Bliss Wear, I just placed an order. Reference: ${orderRef}`
+      `Hello Sisi Wear, I just placed an order. Reference: ${orderRef}`
     );
 
     return (

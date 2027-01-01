@@ -4,7 +4,6 @@
 
 import React, { useEffect, useState } from "react";
 import Image, { ImageProps } from "next/image";
-import { ImageOff } from "lucide-react";
 import { clsx } from "clsx";
 
 interface LuxeImageProps extends Omit<ImageProps, "onLoad" | "onError"> {
@@ -24,41 +23,71 @@ export function LuxeImage({
   sizes = "(max-width: 768px) 50vw, 25vw",
   ...rest
 }: LuxeImageProps) {
-  const [imageStatus, setImageStatus] = useState<{
-    src: ImageProps["src"];
-    status: "loading" | "loaded" | "error";
-  } | null>(null);
-
-  const status = imageStatus?.src === src ? imageStatus.status : "loading";
-  const isLoading = status === "loading";
-  const hasError = status === "error";
+  const [imageStatus, setImageStatus] = useState<"loading" | "loaded">("loading");
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
-    if (!src || !isLoading) return;
-    const timer = setTimeout(() => {
-      setImageStatus({ src, status: "error" });
-      onError?.();
-    }, 8000);
-    return () => clearTimeout(timer);
-  }, [src, isLoading, onError]);
+    setImageStatus("loading");
+    setAttempt(0);
+  }, [src]);
 
-  if (!src || hasError) {
+  useEffect(() => {
+    if (!src || imageStatus === "loaded") return;
+
+    const timer = setTimeout(() => {
+      setAttempt((current) => {
+        if (current >= 5) return current;
+        return current + 1;
+      });
+    }, attempt === 0 ? 500 : 2500);
+
+    return () => clearTimeout(timer);
+  }, [src, attempt, imageStatus]);
+
+  useEffect(() => {
+    if (!src || imageStatus === "loaded") return;
+
+    function retryWhenVisible() {
+      if (document.visibilityState === "visible") {
+        setAttempt((current) => (current < 5 ? current + 1 : current));
+      }
+    }
+
+    document.addEventListener("visibilitychange", retryWhenVisible);
+    window.addEventListener("focus", retryWhenVisible);
+    return () => {
+      document.removeEventListener("visibilitychange", retryWhenVisible);
+      window.removeEventListener("focus", retryWhenVisible);
+    };
+  }, [src, imageStatus]);
+
+  if (!src) {
     return (
       <div
         className={clsx(
-          "flex flex-col items-center justify-center bg-luxe-beige text-luxe-muted",
+          "luxe-shimmer",
           fill && "absolute inset-0",
           containerClassName
         )}
         aria-label={fallbackLabel}
-      >
-        <ImageOff className="h-6 w-6 mb-1 opacity-60" aria-hidden="true" />
-        <span className="text-[10px] px-2 text-center line-clamp-1">
-          {fallbackLabel}
-        </span>
-      </div>
+      />
     );
   }
+
+  const retrySrc = (() => {
+    if (
+      attempt === 0 ||
+      typeof src !== "string" ||
+      !/^https?:\/\//i.test(src)
+    ) {
+      return src;
+    }
+
+    const separator = src.includes("?") ? "&" : "?";
+    return `${src}${separator}sisi_retry=${attempt}`;
+  })();
+
+  const isLoading = imageStatus === "loading";
 
   return (
     <div
@@ -73,7 +102,7 @@ export function LuxeImage({
       )}
 
       <Image
-        src={src}
+        src={retrySrc}
         alt={alt}
         fill={fill}
         sizes={sizes}
@@ -83,10 +112,11 @@ export function LuxeImage({
           isLoading ? "opacity-0" : "opacity-100 luxe-fade-in",
           className
         )}
-        onLoad={() => setImageStatus({ src, status: "loaded" })}
+        onLoad={() => setImageStatus("loaded")}
         onError={() => {
-          setImageStatus({ src, status: "error" });
-          onError?.();
+          setImageStatus("loading");
+          setAttempt((current) => (current < 5 ? current + 1 : current));
+          if (attempt >= 4) onError?.();
         }}
         {...rest}
       />

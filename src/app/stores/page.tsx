@@ -71,7 +71,7 @@ export default function StoresPage() {
           Official Stores
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          Browse stores selling on Bliss Wear. Different stores can offer the same
+          Browse stores selling on Sisi Wear. Different stores can offer the same
           product at different prices—select the store option you prefer on any
           product page.
         </p>

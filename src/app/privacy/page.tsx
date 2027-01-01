@@ -17,15 +17,15 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Privacy Notice | Bliss Wear",
+  title: "Privacy Notice | Sisi Wear",
   description:
-    "Privacy Notice explaining what data Bliss Wear collects, how it is used, how it is protected, and your rights.",
+    "Privacy Notice explaining what data Sisi Wear collects, how it is used, how it is protected, and your rights.",
 };
 
 export default function PrivacyPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello Bliss Wear, I have a question about my privacy and data."
+    "Hello Sisi Wear, I have a question about my privacy and data."
   );
 
   return (
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
           Privacy Notice
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          This notice explains what information Bliss Wear collects when you shop,
+          This notice explains what information Sisi Wear collects when you shop,
           how we use it, and how we keep it safe.
         </p>
       </div>
@@ -89,7 +89,7 @@ export default function PrivacyPage() {
             </h2>
           </div>
           <p className="text-xs text-luxe-muted leading-relaxed">
-            Bliss Wear never stores your full card number, CVV, PIN or bank
+            Sisi Wear never stores your full card number, CVV, PIN or bank
             password. Card payments are processed only on Paystack&apos;s secure
             payment page. Customer care will never ask for those details on
             WhatsApp or phone.
@@ -194,7 +194,7 @@ export default function PrivacyPage() {
           Privacy Questions?
         </h2>
         <p className="text-xs text-luxe-muted mt-1">
-          Chat with Bliss Wear customer care on WhatsApp for privacy or data
+          Chat with Sisi Wear customer care on WhatsApp for privacy or data
           requests.
         </p>
         <a

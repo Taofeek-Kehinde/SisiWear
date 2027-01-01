@@ -18,9 +18,9 @@ import {
 import { formatNaira, buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Delivery Options and Timelines | Bliss Wear",
+  title: "Delivery Options and Timelines | Sisi Wear",
   description:
-    "Delivery options, timelines and fees for Bliss Wear orders across Nigeria.",
+    "Delivery options, timelines and fees for Sisi Wear orders across Nigeria.",
 };
 
 const deliveryOptions = [
@@ -49,7 +49,7 @@ const deliveryOptions = [
 export default function DeliveryHelpPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello Bliss Wear, I need help with delivery for my order."
+    "Hello Sisi Wear, I need help with delivery for my order."
   );
 
   return (
@@ -67,7 +67,7 @@ export default function DeliveryHelpPage() {
           Delivery Options and Timelines
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          How Bliss Wear delivers your beauty, hair and fashion orders across
+          How Sisi Wear delivers your beauty, hair and fashion orders across
           Nigeria.
         </p>
       </div>
@@ -134,7 +134,7 @@ export default function DeliveryHelpPage() {
           <p className="text-xs text-luxe-muted mt-1 leading-relaxed">
             All orders must be paid for before delivery. Payment is made
             securely through Paystack or bank transfer at checkout. Card
-            details are never stored on Bliss Wear.
+            details are never stored on Sisi Wear.
           </p>
         </div>
       </section>

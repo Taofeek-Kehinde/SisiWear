@@ -15,9 +15,9 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Return Policy | Bliss Wear",
+  title: "Return Policy | Sisi Wear",
   description:
-    "Official Bliss Wear return policy covering eligibility, timelines, item condition rules and refund terms.",
+    "Official Sisi Wear return policy covering eligibility, timelines, item condition rules and refund terms.",
 };
 
 const eligibleItems = [
@@ -40,7 +40,7 @@ const ineligibleItems = [
 export default function ReturnPolicyPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello Bliss Wear, I have a question about the return policy."
+    "Hello Sisi Wear, I have a question about the return policy."
   );
 
   return (
@@ -59,7 +59,7 @@ export default function ReturnPolicyPage() {
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
           Please read this policy carefully before requesting a return or
-          exchange on Bliss Wear.
+          exchange on Sisi Wear.
         </p>
       </div>
 
@@ -164,7 +164,7 @@ export default function ReturnPolicyPage() {
           </h2>
           <p className="text-xs text-luxe-muted mt-1 leading-relaxed">
             All orders must be paid for before delivery. Payments are processed
-            securely through Paystack. Bliss Wear never asks for or stores your
+            securely through Paystack. Sisi Wear never asks for or stores your
             card number or CVV.
           </p>
         </div>

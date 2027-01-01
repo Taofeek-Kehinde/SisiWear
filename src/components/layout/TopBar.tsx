@@ -36,7 +36,7 @@ export function TopBar() {
             href="/sell"
             className="hidden sm:inline hover:text-luxe-pink font-medium"
           >
-            Sell on Bliss Wear
+            Sell on Sisi Wear
           </Link>
           <Link
             href="/help"

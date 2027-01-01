@@ -175,8 +175,8 @@ export default function ProductPage() {
     const whatsappUrl = buildWhatsAppUrl(
         WHATSAPP_PRIMARY,
         product
-            ? `Hello Bliss Wear, I have a question about ${product.name}.`
-            : "Hello Bliss Wear, I have a question about a product."
+            ? `Hello Sisi Wear, I have a question about ${product.name}.`
+            : "Hello Sisi Wear, I have a question about a product."
     );
 
     if (loading) {

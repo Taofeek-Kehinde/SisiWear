@@ -17,15 +17,15 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Terms and Conditions | Bliss Wear",
+  title: "Terms and Conditions | Sisi Wear",
   description:
-    "Terms and Conditions for shopping on Bliss Wear, including accounts, pricing, payment before delivery, returns and acceptable use.",
+    "Terms and Conditions for shopping on Sisi Wear, including accounts, pricing, payment before delivery, returns and acceptable use.",
 };
 
 export default function TermsPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello Bliss Wear, I have a question about your Terms and Conditions."
+    "Hello Sisi Wear, I have a question about your Terms and Conditions."
   );
 
   return (
@@ -43,22 +43,22 @@ export default function TermsPage() {
           Terms and Conditions
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          Please read these terms carefully before using Bliss Wear. By browsing,
+          Please read these terms carefully before using Sisi Wear. By browsing,
           creating an account or placing an order, you agree to these terms.
         </p>
       </div>
 
       <div className="space-y-4">
-        {/* 1. About Bliss Wear */}
+        {/* 1. About Sisi Wear */}
         <section className="bg-white border border-luxe-border rounded-2xl p-4">
           <div className="flex items-center gap-2 mb-2">
             <FileText className="h-4 w-4 text-luxe-pink" aria-hidden="true" />
             <h2 className="text-sm font-bold text-luxe-ink">
-              1. About Bliss Wear
+              1. About Sisi Wear
             </h2>
           </div>
           <p className="text-xs text-luxe-muted leading-relaxed">
-            Bliss Wear is an online beauty and fashion store for women in Nigeria.
+            Sisi Wear is an online beauty and fashion store for women in Nigeria.
             We list products across hair, wigs, underwear, shoes, bags,
             eyelashes, makeup, nails, skincare, perfume, hair care tools and
             accessories. Products may be sold by different stores at different
@@ -113,7 +113,7 @@ export default function TermsPage() {
           </div>
           <p className="text-xs text-luxe-muted leading-relaxed">
             All orders must be paid for before delivery. Payments are processed
-            securely through Paystack or bank transfer. Bliss Wear never stores
+            securely through Paystack or bank transfer. Sisi Wear never stores
             your full card number or CVV. When you check out the last available
             unit, the item is reserved for 30 minutes while payment is
             confirmed. If payment is not completed within 30 minutes, the
@@ -184,7 +184,7 @@ export default function TermsPage() {
           Questions About These Terms?
         </h2>
         <p className="text-xs text-luxe-muted mt-1">
-          Chat with Bliss Wear customer care on WhatsApp for clarification.
+          Chat with Sisi Wear customer care on WhatsApp for clarification.
         </p>
         <a
           href={whatsappUrl}

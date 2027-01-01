@@ -16,9 +16,9 @@ import { WHATSAPP_PRIMARY } from "@/lib/constants";
 import { buildWhatsAppUrl } from "@/lib/format";
 
 export const metadata = {
-  title: "Sell on Bliss Wear | Bliss Wear",
+  title: "Sell on Sisi Wear | Sisi Wear",
   description:
-    "Partner with Bliss Wear to sell hair, wigs, underwear, shoes, bags, makeup and beauty products to women across Nigeria.",
+    "Partner with Sisi Wear to sell hair, wigs, underwear, shoes, bags, makeup and beauty products to women across Nigeria.",
 };
 
 const benefits = [
@@ -55,7 +55,7 @@ const requirements = [
 export default function SellPage() {
   const whatsappUrl = buildWhatsAppUrl(
     WHATSAPP_PRIMARY,
-    "Hello Bliss Wear, I want to sell my products on Bliss Wear."
+    "Hello Sisi Wear, I want to sell my products on Sisi Wear."
   );
 
   return (
@@ -70,10 +70,10 @@ export default function SellPage() {
 
       <div className="mb-6">
         <h1 className="font-script text-3xl sm:text-4xl text-luxe-pink">
-          Sell on Bliss Wear
+          Sell on Sisi Wear
         </h1>
         <p className="text-xs sm:text-sm text-luxe-muted mt-2">
-          Join Bliss Wear as a store and sell hair, wigs, underwear, shoes, bags,
+          Join Sisi Wear as a store and sell hair, wigs, underwear, shoes, bags,
           makeup, skincare and accessories to women in Nigeria.
         </p>
       </div>
@@ -139,7 +139,7 @@ export default function SellPage() {
       {/* CTA */}
       <section className="bg-luxe-pink-soft border border-luxe-border rounded-2xl p-5 text-center">
         <h2 className="font-script text-2xl text-luxe-pink">
-          Ready to Sell on Bliss Wear?
+          Ready to Sell on Sisi Wear?
         </h2>
         <p className="text-xs text-luxe-muted mt-1">
           Message our onboarding team on WhatsApp to get your store set up.

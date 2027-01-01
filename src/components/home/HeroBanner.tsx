@@ -149,7 +149,7 @@ export function HeroBanner() {
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
-      <div className="relative isolate h-[360px] overflow-hidden rounded-2xl bg-luxe-pink sm:h-[320px] lg:h-[350px]">
+      <div className="relative isolate h-[350px] overflow-hidden rounded-2xl bg-luxe-pink sm:h-[320px] lg:h-[350px]">
         <div
           className={`flex h-full w-[200%] ${
             isTransitioning
@@ -171,13 +171,13 @@ export function HeroBanner() {
             return (
               <article
                 key={`${slide.id}-${position}`}
-                className="relative flex h-full w-1/2 shrink-0 items-center overflow-hidden bg-luxe-pink"
+                className="relative flex h-full w-1/2 shrink-0 flex-col overflow-hidden bg-luxe-pink sm:flex-row"
                 role="group"
                 aria-roledescription="slide"
                 aria-label={`${slideNumber + 1} of ${slides.length}: ${slide.heading}`}
                 aria-hidden={position > 0}
               >
-                <div className="absolute inset-0 md:left-auto md:w-[76%]">
+                <div className="relative h-[180px] w-full shrink-0 sm:absolute sm:inset-y-0 sm:right-0 sm:h-full sm:w-[62%]">
                   {isLocalImage || useFallbackImage ? (
                     <Image
                       src={isLocalImage ? slide.image : banner5}
@@ -212,18 +212,18 @@ export function HeroBanner() {
                   )}
                 </div>
 
-                <div className="relative z-10 max-w-xl px-6 pb-7 pt-6 text-white sm:px-10 md:w-[55%] md:pb-6">
-                  <h1 className="max-w-lg text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">
+                <div className="relative z-10 flex h-[170px] w-full flex-col justify-center px-5 text-white sm:absolute sm:left-0 sm:h-full sm:w-[38%] sm:px-8 md:px-10 lg:px-12">
+                  <h2 className="max-w-lg text-xl font-extrabold leading-[1.12] sm:text-3xl sm:leading-tight lg:text-4xl">
                     {slide.heading}
-                  </h1>
+                  </h2>
                   {slide.description && (
-                    <p className="mt-3 max-w-md text-sm leading-relaxed text-white/85 sm:text-base">
+                    <p className="mt-2 max-w-md text-[11px] leading-[1.35] text-white/85 sm:mt-3 sm:text-sm lg:text-base">
                       {slide.description}
                     </p>
                   )}
                   <Link
                     href={slide.ctaHref}
-                    className="mt-5 inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-bold text-luxe-pink-dark transition-colors hover:bg-luxe-gold-soft"
+                    className="mt-2.5 inline-flex self-start items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-bold text-luxe-pink-dark transition-colors hover:bg-luxe-gold-soft sm:mt-5 sm:px-5 sm:py-3 sm:text-sm"
                     tabIndex={position === 0 ? undefined : -1}
                   >
                     {slide.ctaLabel}
@@ -236,7 +236,7 @@ export function HeroBanner() {
         </div>
 
         {slides.length > 1 && (
-          <div className="absolute bottom-4 inset-x-0 z-20 flex items-center justify-center gap-2">
+          <div className="absolute bottom-[164px] inset-x-0 z-20 flex items-center justify-center gap-2 sm:bottom-4">
             {slides.map((slide, index) => (
               <button
                 key={slide.id}
